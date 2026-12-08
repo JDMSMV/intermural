@@ -3,39 +3,34 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import Footer from '@/components/Footer';
+import { getProduct as getProductData } from '@/lib/products';
 
-// In production this would be a real data fetch
+// Real product data from lib/products
 function getProduct(slug: string) {
-  const name = slug
-    .split('-')
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(' ');
-
-  const prices: Record<string, string> = {
-    'seasons-varsity-jacket': '$185',
-    'seasons-heavy-fleece-hoodie': '$95',
-    'varsity-letter-jacket-custom': '$220',
-    'game-day-full-zip-fleece': '$110',
-    'seasons-crew-sweatshirt': '$85',
-    'custom-spirit-jacket': '$145',
-    'crew-athletic-sock': '$18',
-    'no-show-performance-sock': '$15',
-    'signature-knee-high-sock': '$24',
-    'ankle-sport-sock': '$16',
-  };
+  const real = getProductData(slug);
+  
+  const name = real?.name ?? slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+  const price = real ? `$${real.price.toLocaleString()}` : '$95';
+  const description = real?.description ?? 'Crafted from premium materials selected for both performance and longevity. Every Seasons piece is made to order — fully customized with your school colors, mascot, and lettering. Not a template. Not a catalog reprint. Yours.';
+  const details = real ? [
+    `Fabric: ${real.fabric}`,
+    `Embellishment: ${real.embellishment}`,
+    'Fully customizable — school colors, mascots, lettering',
+    'Made-to-order production (no dead stock)',
+    'Quality guaranteed — we make it right or remake it',
+  ] : [
+    'Fully customizable — school colors, mascots, lettering',
+    'Made-to-order production (no dead stock)',
+    'Premium materials selected per silhouette',
+    'Embroidery and screen print options available',
+    'Quality guaranteed — we make it right or remake it',
+  ];
 
   return {
     name,
-    price: prices[slug] ?? '$95',
-    description:
-      'Crafted from premium materials selected for both performance and longevity. Every Seasons piece is made to order — fully customized with your school colors, mascot, and lettering. Not a template. Not a catalog reprint. Yours.',
-    details: [
-      'Fully customizable — school colors, mascots, lettering',
-      'Made-to-order production (no dead stock)',
-      'Premium materials selected per silhouette',
-      'Embroidery and screen print options available',
-      'Quality guaranteed — we make it right or remake it',
-    ],
+    price,
+    description,
+    details,
     sizingGuide: [
       'XS — Chest 32–34"',
       'S — Chest 35–37"',
@@ -53,16 +48,11 @@ function getProduct(slug: string) {
     ],
     sizes: ['XS', 'S', 'M', 'L', 'XL', '2XL'],
     colors: ['#0d0d0d', '#c8a96e', '#2d4a3e', '#1a3a6e', '#8b1a1a'],
-    imageUrl: `https://placehold.co/900x1100/1a1a1a/c8a96e?text=${encodeURIComponent(name.split(' ').slice(0, 2).join('+'))}`,
-    collection: slug.includes('sock') ? 'Socks' : slug.includes('tee') ? 'Event Tees' : 'Jackets',
-    collectionHref: slug.includes('sock')
-      ? '/collections/socks'
-      : slug.includes('tee')
-      ? '/collections/event-tees'
-      : '/collections/jackets',
+    imageUrl: real?.image ?? `https://placehold.co/900x1100/1a1a1a/c8a96e?text=${encodeURIComponent(name.split(' ').slice(0, 2).join('+'))}`,
+    collection: slug.includes('sock') ? 'Socks' : slug.includes('tee') ? 'Event Tees' : 'All Products',
+    collectionHref: slug.includes('sock') ? '/collections/socks' : slug.includes('tee') ? '/collections/event-tees' : '/catalog',
   };
 }
-
 const accordionSections = [
   { id: 'details', label: 'Materials & Details' },
   { id: 'sizing', label: 'Sizing Guide' },
