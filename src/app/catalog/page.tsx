@@ -2,7 +2,6 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { PRODUCTS, CATEGORIES, getProductsByCategory } from '@/lib/products'
-import Footer from '@/components/Footer'
 
 export default function CatalogPage() {
   const [activeCategory, setActiveCategory] = useState<string>('All')
@@ -11,10 +10,10 @@ export default function CatalogPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Header */}
-      <div className="bg-im-black pt-32 pb-16 px-6 lg:px-12">
+      <div style={{ background: '#3C1012' }} className="pt-32 pb-16 px-6 lg:px-12">
         <div className="max-w-[1280px] mx-auto">
-          <p className="text-im-gold text-[10px] uppercase tracking-[0.2em] mb-4 font-medium">Collections</p>
-          <h1 className="text-5xl md:text-6xl font-light text-im-cream uppercase" style={{ letterSpacing: '0.06em' }}>
+          <p style={{ color: '#C8963C' }} className="text-[10px] uppercase tracking-[0.2em] mb-4 font-medium">Collections</p>
+          <h1 style={{ color: '#F5EDD5', letterSpacing: '0.06em' }} className="text-5xl md:text-6xl font-light uppercase">
             All Products
           </h1>
           <p className="text-white/50 text-sm mt-4 max-w-md">
@@ -78,7 +77,6 @@ export default function CatalogPage() {
         </div>
       </div>
 
-      <Footer />
     </div>
   )
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import { Inter, Cormorant_Garamond } from 'next/font/google'
+import { Inter, Libre_Baskerville, Courier_Prime } from 'next/font/google'
 import './globals.css'
 import Navbar from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -11,21 +11,29 @@ const inter = Inter({
   display: 'swap',
 })
 
-const cormorant = Cormorant_Garamond({
+const baskerville = Libre_Baskerville({
   subsets: ['latin'],
-  weight: ['300', '400', '500', '600'],
+  weight: ['400', '700'],
   style: ['normal', 'italic'],
-  variable: '--font-cormorant',
+  variable: '--font-baskerville',
+  display: 'swap',
+})
+
+const courierPrime = Courier_Prime({
+  subsets: ['latin'],
+  weight: ['400', '700'],
+  style: ['normal', 'italic'],
+  variable: '--font-courier',
   display: 'swap',
 })
 
 export const metadata: Metadata = {
-  title: 'Seasons — Wear the School. Own the Story.',
-  description: 'Premium school spirit wear built for champions.',
-  keywords: 'school spirit wear, custom uniforms, varsity jackets, high school apparel, athletic luxury',
+  title: 'Seasons — School spirit, season after season.',
+  description: 'American sportswear through the lens of school spirit.',
+  keywords: 'school spirit wear, custom uniforms, varsity jackets, high school apparel, collegiate',
   openGraph: {
-    title: 'Seasons — Wear the School. Own the Story.',
-    description: 'Premium school spirit wear built for champions.',
+    title: 'Seasons — School spirit, season after season.',
+    description: 'American sportswear through the lens of school spirit.',
     type: 'website',
   },
 }
@@ -36,8 +44,8 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${cormorant.variable}`}>
-      <body className="font-serif bg-white text-im-text-dark antialiased">
+    <html lang="en" className={`${inter.variable} ${baskerville.variable} ${courierPrime.variable}`}>
+      <body style={{ margin: 0, background: '#fff', color: '#1A1008', fontFamily: "'Libre Baskerville', Georgia, serif" }}>
         <Navbar />
         <main>{children}</main>
         <Footer />

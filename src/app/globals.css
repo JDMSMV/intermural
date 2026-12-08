@@ -4,7 +4,15 @@
 
 :root {
   --font-inter: 'Inter', sans-serif;
-  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-baskerville: 'Libre Baskerville', Georgia, serif;
+  --font-courier: 'Courier Prime', 'Courier New', monospace;
+  /* Seasons brand tokens */
+  --seasons-maroon: #3C1012;
+  --seasons-green: #1E3B2F;
+  --seasons-gold: #C8963C;
+  --seasons-cream: #F0E8DB;
+  --seasons-crimson: #8B1A1A;
+  --seasons-offwhite: #F5EDD5;
 }
 
 * {
@@ -17,18 +25,18 @@ html, body {
   max-width: 100vw;
   overflow-x: hidden;
   background-color: #ffffff;
-  color: #111111;
+  color: #1A1008;
 }
 
 body {
-  font-family: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  font-family: var(--font-baskerville), 'Libre Baskerville', Georgia, serif;
   font-weight: 400;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  font-family: var(--font-baskerville), 'Libre Baskerville', Georgia, serif;
   font-weight: 400;
 }
 
