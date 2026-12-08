@@ -15,7 +15,7 @@ const schoolLinks = [
 const connectLinks = [
   { href: '#', label: 'Instagram' },
   { href: '#', label: 'Twitter / X' },
-  { href: 'mailto:hello@intermural.co', label: 'hello@intermural.co' },
+  { href: 'mailto:hello@seasons.co', label: 'hello@seasons.co' },
 ];
 
 export default function Footer() {
@@ -27,7 +27,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
             <p className="text-[11px] uppercase tracking-[0.18em] text-[#111111] mb-4">
-              Inter Mural
+              Seasons
             </p>
             <p className="text-[11px] text-[#888] font-light leading-relaxed max-w-[180px]">
               Premium spirit wear for schools that take pride in everything.
@@ -92,7 +92,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-black/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-3">
           <p className="text-[9px] uppercase tracking-[0.15em] text-[#555]">
-            © 2024 Inter Mural. All rights reserved.
+            © 2024 Seasons. All rights reserved.
           </p>
           <p className="text-[9px] uppercase tracking-[0.15em] text-[#555]">
             Premium School Spirit Wear — New York

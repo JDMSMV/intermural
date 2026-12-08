@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import Hero from '@/components/Hero'
 
 export const metadata: Metadata = {
-  title: 'For Schools — Inter Mural',
-  description: 'Bring Inter Mural to your school. Premium spirit wear programs with dedicated account management.',
+  title: 'For Schools — Seasons',
+  description: 'Bring Seasons to your school. Premium spirit wear programs with dedicated account management.',
 }
 
 const valueProps = [
@@ -30,7 +30,7 @@ export default function SchoolsPage() {
     <>
       <Hero
         eyebrow="School Programs"
-        tagline="Bring Inter Mural to Your School"
+        tagline="Bring Seasons to Your School"
         sub="Premium school spirit wear, custom-designed for your community. Zero risk, zero leftover inventory — just results."
         ctaPrimary={{ label: 'Apply Now', href: '#apply' }}
         ctaSecondary={{ label: 'How It Works', href: '#process' }}
@@ -43,7 +43,7 @@ export default function SchoolsPage() {
       <section className="bg-im-deep py-24 border-b border-white/10">
         <div className="max-w-content mx-auto px-6">
           <div className="text-center mb-16">
-            <p className="text-im-gold text-[10px] tracking-[0.2em] uppercase mb-4 font-medium">Why Inter Mural</p>
+            <p className="text-im-gold text-[10px] tracking-[0.2em] uppercase mb-4 font-medium">Why Seasons</p>
             <h2 className="text-im-cream font-light text-3xl md:text-4xl uppercase" style={{ letterSpacing: '0.05em' }}>
               Premium Materials. Expert Design.
             </h2>

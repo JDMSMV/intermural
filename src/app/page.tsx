@@ -6,13 +6,13 @@ import CollectionCard from '@/components/CollectionCard'
 import EditorialSection from '@/components/EditorialSection'
 
 export const metadata: Metadata = {
-  title: 'Inter Mural — Wear the School. Own the Story.',
+  title: 'Seasons — Wear the School. Own the Story.',
   description: 'Premium high school spirit wear and custom uniforms. Athluxury spirit wear for champions.',
 }
 
 const featuredProducts = [
-  { name: 'Intramural Varsity Jacket', price: 'Starting at $185', image: '/images/featured-varsity-jacket.png', slug: 'intramural-varsity-jacket', tag: 'Bestseller' },
-  { name: 'Heavy Fleece Hoodie', price: 'Starting at $95', image: '/images/featured-fleece-hoodie.png', slug: 'inter-mural-heavy-fleece-hoodie' },
+  { name: 'Seasons Varsity Jacket', price: 'Starting at $185', image: '/images/featured-varsity-jacket.png', slug: 'seasons-varsity-jacket', tag: 'Bestseller' },
+  { name: 'Heavy Fleece Hoodie', price: 'Starting at $95', image: '/images/featured-fleece-hoodie.png', slug: 'seasons-heavy-fleece-hoodie' },
   { name: 'Signature Knee-High Sock', price: 'Starting at $24', image: '/images/featured-knee-high-sock.png', slug: 'signature-knee-high-sock', tag: 'New' },
   { name: 'Game Day Full-Zip Fleece', price: 'Starting at $110', image: '/images/featured-game-day-fleece.png', slug: 'game-day-full-zip-fleece' },
 ]
@@ -57,9 +57,9 @@ export default function HomePage() {
       <EditorialSection
         eyebrow="The Philosophy"
         headline="We don't do junk. We do legacy."
-        body="Inter Mural was built on a simple belief: your school deserves better. Better materials. Better design. Better fit. We bring the same obsessive craft that goes into luxury sportswear and put it on every back, across every school that earns it."
+        body="Seasons was built on a simple belief: your school deserves better. Better materials. Better design. Better fit. We bring the same obsessive craft that goes into luxury sportswear and put it on every back, across every school that earns it."
         image="/images/philosophy-fleece.png"
-        imageAlt="Inter Mural Philosophy"
+        imageAlt="Seasons Philosophy"
         imagePosition="right"
       />
 
@@ -99,7 +99,7 @@ export default function HomePage() {
             ))}
           </div>
           <Link href="/schools" className="inline-block bg-im-gold text-im-black text-xs uppercase tracking-widest px-10 py-4 font-medium hover:bg-im-gold/90 transition-colors duration-200">
-            Bring Inter Mural to Your School
+            Bring Seasons to Your School
           </Link>
         </div>
       </section>

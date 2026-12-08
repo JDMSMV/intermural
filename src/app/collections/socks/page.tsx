@@ -4,7 +4,7 @@ import Hero from '@/components/Hero'
 import ProductCard from '@/components/ProductCard'
 
 export const metadata: Metadata = {
-  title: 'The Sock Program — Inter Mural',
+  title: 'The Sock Program — Seasons',
   description: 'Athletic socks engineered for performance and built for pride. Custom designs for your school.',
 }
 
@@ -54,10 +54,10 @@ export default function SocksPage() {
         <div className="max-w-content mx-auto px-6 max-w-3xl">
           <p className="text-im-gold text-[10px] tracking-[0.2em] uppercase mb-6 font-medium">The Manifesto</p>
           <blockquote className="text-im-cream font-light text-2xl md:text-3xl leading-relaxed" style={{ letterSpacing: '0.03em' }}>
-            &ldquo;In athletic culture, the sock is a statement. It&apos;s the first thing you pull up before the game and the last thing you take off after. Inter Mural makes it count.&rdquo;
+            &ldquo;In athletic culture, the sock is a statement. It&apos;s the first thing you pull up before the game and the last thing you take off after. Seasons makes it count.&rdquo;
           </blockquote>
           <p className="text-im-muted text-sm mt-6">
-            Every Inter Mural sock is made from performance-grade cotton blends with reinforced heel and toe construction. Custom woven logos, team colors, and school branding — not printed, woven.
+            Every Seasons sock is made from performance-grade cotton blends with reinforced heel and toe construction. Custom woven logos, team colors, and school branding — not printed, woven.
           </p>
         </div>
       </section>

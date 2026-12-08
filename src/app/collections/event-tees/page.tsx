@@ -3,7 +3,7 @@ import Hero from '@/components/Hero'
 import ProductCard from '@/components/ProductCard'
 
 export const metadata: Metadata = {
-  title: 'Event Tees — Inter Mural',
+  title: 'Event Tees — Seasons',
   description: 'Custom event tees for homecoming, big game, back to school, and senior week. Made for the moment.',
 }
 

@@ -20,12 +20,12 @@ const cormorant = Cormorant_Garamond({
 })
 
 export const metadata: Metadata = {
-  title: 'Inter Mural — Premium School Spirit Wear',
-  description: 'Wear the School. Own the Story. Premium high school spirit wear and custom uniforms built for champions.',
+  title: 'Seasons — Wear the School. Own the Story.',
+  description: 'Premium school spirit wear built for champions.',
   keywords: 'school spirit wear, custom uniforms, varsity jackets, high school apparel, athletic luxury',
   openGraph: {
-    title: 'Inter Mural — Premium School Spirit Wear',
-    description: 'Wear the School. Own the Story.',
+    title: 'Seasons — Wear the School. Own the Story.',
+    description: 'Premium school spirit wear built for champions.',
     type: 'website',
   },
 }

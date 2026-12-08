@@ -12,11 +12,11 @@ function getProduct(slug: string) {
     .join(' ');
 
   const prices: Record<string, string> = {
-    'intramural-varsity-jacket': '$185',
-    'inter-mural-heavy-fleece-hoodie': '$95',
+    'seasons-varsity-jacket': '$185',
+    'seasons-heavy-fleece-hoodie': '$95',
     'varsity-letter-jacket-custom': '$220',
     'game-day-full-zip-fleece': '$110',
-    'intramural-crew-sweatshirt': '$85',
+    'seasons-crew-sweatshirt': '$85',
     'custom-spirit-jacket': '$145',
     'crew-athletic-sock': '$18',
     'no-show-performance-sock': '$15',
@@ -28,7 +28,7 @@ function getProduct(slug: string) {
     name,
     price: prices[slug] ?? '$95',
     description:
-      'Crafted from premium materials selected for both performance and longevity. Every Inter Mural piece is made to order — fully customized with your school colors, mascot, and lettering. Not a template. Not a catalog reprint. Yours.',
+      'Crafted from premium materials selected for both performance and longevity. Every Seasons piece is made to order — fully customized with your school colors, mascot, and lettering. Not a template. Not a catalog reprint. Yours.',
     details: [
       'Fully customizable — school colors, mascots, lettering',
       'Made-to-order production (no dead stock)',
@@ -116,7 +116,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
               {/* Title block */}
               <div className="mb-6">
                 <p className="text-[9px] uppercase tracking-[0.2em] text-[#c8a96e] mb-3">
-                  Inter Mural
+                  Seasons
                 </p>
                 <h1
                   className="font-light text-[28px] md:text-[32px] text-[#f5f5f5] mb-2 leading-tight"
@@ -198,7 +198,7 @@ export default function ProductPage({ params }: { params: { slug: string } }) {
 
               {/* Note */}
               <p className="text-[9px] text-[#555] font-light mb-8 leading-relaxed">
-                All Inter Mural products are made-to-order. Final pricing confirmed after school
+                All Seasons products are made-to-order. Final pricing confirmed after school
                 colors and customization options are selected with your account manager.
               </p>
 

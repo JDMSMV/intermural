@@ -3,16 +3,16 @@ import Hero from '@/components/Hero'
 import ProductCard from '@/components/ProductCard'
 
 export const metadata: Metadata = {
-  title: 'Jackets — Inter Mural',
+  title: 'Jackets — Seasons',
   description: 'Premium varsity jackets and fleece for your school. Custom designs, expert quality, built to last.',
 }
 
 const products = [
-  { name: 'Intramural Varsity Jacket', price: 'Starting at $185', imageUrl: '/images/collection-jackets.png', slug: 'intramural-varsity-jacket', tag: 'Bestseller' },
-  { name: 'Inter Mural Heavy Fleece Hoodie', price: 'Starting at $95', imageUrl: '/images/philosophy-fleece.png', slug: 'inter-mural-heavy-fleece-hoodie' },
+  { name: 'Seasons Varsity Jacket', price: 'Starting at $185', imageUrl: '/images/collection-jackets.png', slug: 'seasons-varsity-jacket', tag: 'Bestseller' },
+  { name: 'Seasons Heavy Fleece Hoodie', price: 'Starting at $95', imageUrl: '/images/philosophy-fleece.png', slug: 'seasons-heavy-fleece-hoodie' },
   { name: 'Varsity Letter Jacket (Custom)', price: 'Starting at $220', imageUrl: '/images/collection-jackets.png', slug: 'varsity-letter-jacket-custom', tag: 'Custom' },
   { name: 'Game Day Full-Zip Fleece', price: 'Starting at $110', imageUrl: '/images/collection-jackets.png', slug: 'game-day-full-zip-fleece' },
-  { name: 'Intramural Crew Sweatshirt', price: 'Starting at $85', imageUrl: '/images/philosophy-fleece.png', slug: 'intramural-crew-sweatshirt' },
+  { name: 'Seasons Crew Sweatshirt', price: 'Starting at $85', imageUrl: '/images/philosophy-fleece.png', slug: 'seasons-crew-sweatshirt' },
   { name: 'Custom Spirit Jacket', price: 'Starting at $145', imageUrl: '/images/collection-jackets.png', slug: 'custom-spirit-jacket', tag: 'New' },
 ]
 
@@ -37,7 +37,7 @@ export default function JacketsPage() {
             </h2>
           </div>
           <p className="text-im-muted text-base leading-relaxed">
-            Every jacket in the Inter Mural line is designed to outlast the season. Heavyweight materials, custom embroidery, and meticulous finishing — because your school deserves better.
+            Every jacket in the Seasons line is designed to outlast the season. Heavyweight materials, custom embroidery, and meticulous finishing — because your school deserves better.
           </p>
         </div>
       </section>

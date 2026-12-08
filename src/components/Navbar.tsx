@@ -35,7 +35,7 @@ export default function Navbar() {
         <div className="max-w-[1280px] mx-auto px-6 lg:px-12 h-[60px] flex items-center justify-between">
           {/* Wordmark */}
           <Link href="/" className={`font-light text-[11px] uppercase tracking-[0.18em] transition-colors duration-300 ${brandColor}`}>
-            Inter Mural
+            Seasons
           </Link>
 
           {/* Center Nav — Desktop */}
